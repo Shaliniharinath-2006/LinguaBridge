@@ -1,0 +1,6 @@
+{
+  "name": "LinguaBridge",
+  "description": "Multilingual AI language learning platform with an interactive Gemini tutor, speech transcription, audio pronunciation, contextual translation, structured lessons, and personalized progress analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
